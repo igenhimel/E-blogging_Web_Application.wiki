@@ -1,1 +1,1 @@
-[SRS PDF](https://docs.google.com/document/d/1T1K3V2xpNdTXcQmXepB4JAaEWDiEBNvlmzIeoN6iXK4/edit)
+[SRS PDF](https://drive.google.com/file/d/1tpNErPsKi-C96wm4TkZQ4lUeXTrVswlO/view?usp=sharing)
