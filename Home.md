@@ -1,1 +1,1 @@
-Welcome to the CSE327_Project wiki!
+Welcome to the E-blogging web Application wiki!
