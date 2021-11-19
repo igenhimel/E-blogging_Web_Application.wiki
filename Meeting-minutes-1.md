@@ -25,12 +25,12 @@
 <tr>
 <td>Research Coding Standard</td>
 <td>IE, AA</td>
-<td>01/12/2021</td>
+<td>24/11/2021</td>
 </tr>
 <tr>
 <td>Documentation Tools</td>
 <td>MA, SA</td>
-<td>01/12/2021</td>
+<td>24/11/2021</td>
 </tr>
 </table>
 
