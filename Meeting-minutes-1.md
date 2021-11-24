@@ -1,7 +1,7 @@
 **Date/Location: 17-November-2021, Google Meet**<br>
 
 **Attendees:**
-1. Md. Habib Al Hasan (MA)
+1. Md. Habib Al Hasan (MH)
 1. Sheikh Asiful Islam (SA)
 1. Israk Entisar(IE)
 1. Alvi Anower (AA).
@@ -29,7 +29,7 @@
 </tr>
 <tr>
 <td>Documentation Tools</td>
-<td>MA, SA</td>
+<td>MH, SA</td>
 <td>24/11/2021</td>
 </tr>
 </table>
