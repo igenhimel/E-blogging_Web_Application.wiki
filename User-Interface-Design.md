@@ -36,11 +36,23 @@
 
 ## View And Follow Profile
 
+![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/view%20and%20follow.png?raw=true)
+
 ## Following
+
+![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/following.png?raw=true)
+
+## Home
+
+![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/home.png?raw=true)
 
 ## Search
 
+![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/search.png?raw=true)
+
 ## Forgot Password
+
+![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/forgot_pass.png?raw=true)
 
 
 
