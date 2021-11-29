@@ -6,7 +6,7 @@
 
 ![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/ui%20design(signup%20error).png?raw=true)
 
-## Login![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/createPost.png?raw=true)
+## Login
 
 ![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/ui%20design(login).png?raw=true)
 
