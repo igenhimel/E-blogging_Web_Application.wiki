@@ -25,10 +25,10 @@ Example:<br>
 }</pre>
 
 ## Module Name:
-Module names with a single word will be lower case. For names with multiple words, the naming convention will be Pascal Casing.<br>
+Module names with a single word will be lower case. For names with multiple words, the naming convention will be Camel Casing.<br>
 
 Example:<br>
-<pre>module.export = GetMyName(req, res){
+<pre>module.export = getMyName(req, res){
     let myData = User.findOne({req.user.id})
     console.log(myData)
 }</pre>
