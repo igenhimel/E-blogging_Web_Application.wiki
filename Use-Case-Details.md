@@ -2,7 +2,7 @@
 
 ## Title : Create an new account
 
-**Actor:** blogger<br>
+**Actor:** blogger <br>
 
 **Scenario:** <br>
 
@@ -36,7 +36,7 @@
 * System authenticate users.
 * Store logged-in user information in cookies and sessions
 
-**Exception:**<br>
+**Exception:** <br>
 
 * Handling unregistered users & redirecting them to the login page.
 * No database connection.
