@@ -1,9 +1,9 @@
-# Coding Standard: NodeJS
+# Coding Standard:  NodeJS
 
 ## Variable Name:
 Variable names with a single word will be lower case. For multiple words, the name will be Camel Casing. <br>
 
-Example:<br>
+Example: <br>
 
 <pre>int  section
 int courseCode</pre>
