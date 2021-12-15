@@ -2,9 +2,9 @@
 
 ## Title : Create an new account
 
-**Actor:** blogger <br>
+**Actor:** blogger  <br>
 
-**Scenario:** <br>
+**Scenario:**  <br>
 
 * Go to "E-blogging Web Application" and the system serves with the Signup  page.
 * Enter username, email, password, confirm password.
