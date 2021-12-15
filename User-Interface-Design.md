@@ -1,18 +1,18 @@
 ## Create New Account
 
-![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/ui%20design(signup).png?raw=true)
+![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/ui%20design(signup).png?raw= true)
 
 ## Signup Error
 
-![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/ui%20design(signup%20error).png?raw=true)
+![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/ui%20design(signup%20error).png?raw= true)
 
 ## Login
 
-![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/ui%20design(login).png?raw=true)
+![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/ui%20design(login).png?raw= true)
 
 ## Create Profile
 
-![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/ui%20design(createProfile).png?raw=true)
+![](https://github.com/igenhimel/igenhimel_1/blob/main/ui_design/ui%20design(createProfile).png?raw= true)
 
 ## Profile
 
