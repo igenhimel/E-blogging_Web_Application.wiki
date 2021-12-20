@@ -322,19 +322,7 @@ Requirements
     * Users should proper idea regarding the specific post tag that they want to search
     * Users can type freely because the system is not case sensitive. 
 
-
-
 11. **As a blogger**<br>
-    **I want** to see notification<br>
-    **So that** I can get idea who are the supporter or commenter of my post.<br>
-
-    **Confirmation:**<br>
-    
-    * Blogger can get recent comment notification.
-    * Blogger can see who like their post.
-    * Blogger can see who are the commenter.
-
-12. **As a blogger**<br>
     **I want** to modify my profile<br>
     **So that** I can update my profile according to my wish.<br>
 
